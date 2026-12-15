@@ -1,0 +1,4 @@
+modele.onnx : partie image de CLIP ViT-B/32 (OpenAI, licence MIT), convertie par Xenova.
+  https://github.com/openai/CLIP - https://huggingface.co/Xenova/clip-vit-base-patch32
+ort*.js, ort*.mjs, ort*.wasm : ONNX Runtime Web (Microsoft, licence MIT).
+  https://github.com/microsoft/onnxruntime
